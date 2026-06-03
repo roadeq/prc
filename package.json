@@ -1,0 +1,7 @@
+{
+  "name": "yacloz-cli",
+  "version": "1.0.0",
+  "bin": {
+    "yacloz": "./index.js"
+  }
+}
